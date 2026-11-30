@@ -1,6 +1,6 @@
 # 📝 13. Roman to Integer (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/roman-to-integer/solutions/8624121/easy-solution-by-prernabarodiya-782w/)
+🔗 [Problem Link](https://leetcode.com/problems/roman-to-integer)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
